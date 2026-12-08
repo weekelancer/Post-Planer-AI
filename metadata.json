@@ -1,0 +1,6 @@
+{
+  "name": "PulseCraft Social",
+  "description": "Mobile-first Facebook Post Management System with brand profile settings, multi-format AI post generation, live composer sandbox, pipeline agents, and campaign scheduling.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
